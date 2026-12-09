@@ -1,0 +1,8 @@
+# ar-glasses-prototype · $0 手机 + Mac 原型
+# 免费依赖：opencv-python / ultralytics / requests / Pillow / numpy
+# Mac 上用 opencv-python（含窗口显示）；无显示的 Linux 服务器/VM 测试时可改用 opencv-python-headless。
+opencv-python
+ultralytics
+requests
+Pillow
+numpy
